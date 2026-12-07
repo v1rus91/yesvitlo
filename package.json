@@ -4,6 +4,7 @@
   "description": "єСвітло — стежить за зарядними станціями (EcoFlow, Anker Solix та ін.) і повідомляє, коли зникає та з'являється світло",
   "type": "module",
   "private": true,
+  "license": "MIT",
   "engines": {
     "node": ">=22.13"
   },

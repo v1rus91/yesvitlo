@@ -94,3 +94,7 @@ npm test
 Створіть `server/providers/<марка>.js` за зразком сусідніх і допишіть у `server/providers/index.js`.
 Провайдер — це об'єкт із полями форми та двома функціями: `listDevices(ctx)` і `read(ctx, devices)`, яка для кожної
 станції повертає `{ online, grid, soc, inW, outW, remainMin }`. Решту (антибрязкіт, історія, сповіщення) робить рушій.
+
+## Ліцензія
+
+[MIT](LICENSE)
