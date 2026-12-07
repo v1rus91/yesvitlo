@@ -1,0 +1,21 @@
+[Unit]
+Description=єСвітло — моніторинг світла через зарядні станції
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=yesvitlo
+Group=yesvitlo
+WorkingDirectory=/opt/yesvitlo/app
+EnvironmentFile=/etc/yesvitlo.env
+ExecStart=/opt/yesvitlo/node/bin/node server/index.js
+Restart=always
+RestartSec=3
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+PrivateTmp=true
+ReadWritePaths=/var/lib/yesvitlo
+
+[Install]
+WantedBy=multi-user.target

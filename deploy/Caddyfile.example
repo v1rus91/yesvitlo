@@ -1,0 +1,12 @@
+# Фрагмент для вашого сайту в Caddyfile: єСвітло живе за адресою /yesvitlo/
+example.com {
+	encode zstd gzip
+	redir /yesvitlo /yesvitlo/ permanent
+	handle /yesvitlo/* {
+		reverse_proxy 127.0.0.1:8787
+	}
+	handle {
+		root * /var/www/example.com
+		file_server
+	}
+}
